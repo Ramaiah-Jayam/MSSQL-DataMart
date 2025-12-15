@@ -1,0 +1,334 @@
+<?xml version="1.0"?>
+<SqlWorkbenchSqlProject xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Name="EFL_Migration_Phase3">
+  <Items>
+    <LogicalFolder Name="Connections" Type="2" Sorted="true">
+      <Items>
+        <ConnectionNode Name="10.154.50.105,1444:Jym_Ramaiah">
+          <Created>2025-08-12T17:44:27.5136617+05:30</Created>
+          <Type>SQL</Type>
+          <Server>10.154.50.105,1444</Server>
+          <UserName>Jym_Ramaiah</UserName>
+          <Authentication>SQL</Authentication>
+          <InitialDB />
+          <LoginTimeout>0</LoginTimeout>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+        <ConnectionNode Name="192.168.1.59,2019:sa">
+          <Created>2025-11-22T14:49:25.535369+05:30</Created>
+          <Type>SQL</Type>
+          <Server>192.168.1.59,2019</Server>
+          <UserName>sa</UserName>
+          <Authentication>SQL</Authentication>
+          <InitialDB>Pre_Live_EFL_2</InitialDB>
+          <LoginTimeout>30</LoginTimeout>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+        <ConnectionNode Name="192.168.1.59,2019:sqldev">
+          <Created>2025-07-28T17:22:05.2288718+05:30</Created>
+          <Type>SQL</Type>
+          <Server>192.168.1.59,2019</Server>
+          <UserName>sqldev</UserName>
+          <Authentication>SQL</Authentication>
+          <InitialDB />
+          <LoginTimeout>30</LoginTimeout>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+        <ConnectionNode Name="192.168.1.59:Sa">
+          <Created>2025-07-30T14:58:16.995821+05:30</Created>
+          <Type>SQL</Type>
+          <Server>192.168.1.59</Server>
+          <UserName>Sa</UserName>
+          <Authentication>SQL</Authentication>
+          <InitialDB />
+          <LoginTimeout>0</LoginTimeout>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+        <ConnectionNode Name="DESKTOP-MKMPTUR:DESKTOP-MKMPTUR\ADMIN">
+          <Created>2025-12-14T14:10:49.9870902+05:30</Created>
+          <Type>SQL</Type>
+          <Server>DESKTOP-MKMPTUR</Server>
+          <UserName />
+          <Authentication>Windows Authentication</Authentication>
+          <InitialDB />
+          <LoginTimeout>30</LoginTimeout>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName />
+        </ConnectionNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Queries" Type="0" Sorted="true">
+      <Items>
+        <FileNode Name="00 CorePD EELPD Migration Tables List .sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>00 CorePD EELPD Migration Tables List .sql</FullPath>
+        </FileNode>
+        <FileNode Name="01 CorePD Migration Script By RJ.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>01 CorePD Migration Script By RJ.sql</FullPath>
+        </FileNode>
+        <FileNode Name="01.2 CorePD Migration Live.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>01.2 CorePD Migration Live.sql</FullPath>
+        </FileNode>
+        <FileNode Name="02 EELPD Migration Script By RJ.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>02 EELPD Migration Script By RJ.sql</FullPath>
+        </FileNode>
+        <FileNode Name="02.2 EELPD Migration Script Live.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>02.2 EELPD Migration Script Live.sql</FullPath>
+        </FileNode>
+        <FileNode Name="03 EELPD TVR  Migration Script.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sa</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sa</AssociatedConnUserName>
+          <FullPath>03 EELPD TVR  Migration Script.sql</FullPath>
+        </FileNode>
+        <FileNode Name="03.2 EELPD TVR Migration Script Live.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>03.2 EELPD TVR Migration Script Live.sql</FullPath>
+        </FileNode>
+        <FileNode Name="04 EELPD Bank Analysis  Migration Script.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sa</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sa</AssociatedConnUserName>
+          <FullPath>04 EELPD Bank Analysis  Migration Script.sql</FullPath>
+        </FileNode>
+        <FileNode Name="04.1 EELPD IncomeExpenses.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sa</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sa</AssociatedConnUserName>
+          <FullPath>04.1 EELPD IncomeExpenses.sql</FullPath>
+        </FileNode>
+        <FileNode Name="04.2 EELPD IncomeExpenses Live.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>04.2 EELPD IncomeExpenses Live.sql</FullPath>
+        </FileNode>
+        <FileNode Name="05 EELPD Decission Migration Script.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>05 EELPD Decission Migration Script.sql</FullPath>
+        </FileNode>
+        <FileNode Name="05.1 EELPD Decission PreLive Script.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>05.1 EELPD Decission PreLive Script.sql</FullPath>
+        </FileNode>
+        <FileNode Name="05.2 EELPD Decission Live Script.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>05.2 EELPD Decission Live Script.sql</FullPath>
+        </FileNode>
+        <FileNode Name="06 CoreDecisionDec24.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>06 CoreDecisionDec24.sql</FullPath>
+        </FileNode>
+        <FileNode Name="06.1 CoreDecisionDec24 PreLive.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>06.1 CoreDecisionDec24 PreLive.sql</FullPath>
+        </FileNode>
+        <FileNode Name="06.2 CoreDecision  Live.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>06.2 CoreDecision  Live.sql</FullPath>
+        </FileNode>
+        <FileNode Name="20251213 Live Migration.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>20251213 Live Migration.sql</FullPath>
+        </FileNode>
+        <FileNode Name="29 EEL PD Migration.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>29 EEL PD Migration.sql</FullPath>
+        </FileNode>
+        <FileNode Name="30 CORE PD Migration.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>30 CORE PD Migration.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CORE PD DataMart Script.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>CORE PD DataMart Script.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CorePD_DataMartScript.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>CorePD_DataMartScript.sql</FullPath>
+        </FileNode>
+        <FileNode Name="CorePD_MetaData_Validation.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>CorePD_MetaData_Validation.sql</FullPath>
+        </FileNode>
+        <FileNode Name="EFL_Live Note20241115.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>EFL_Live Note20241115.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Insert_DM_CoreProduct_CorePD prelive.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>Insert_DM_CoreProduct_CorePD prelive.sql</FullPath>
+        </FileNode>
+        <FileNode Name="PD EEF_MetaData.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>PD EEF_MetaData.sql</FullPath>
+        </FileNode>
+        <FileNode Name="PD EEL CORE Profile on 20250728.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>PD EEL CORE Profile on 20250728.sql</FullPath>
+        </FileNode>
+        <FileNode Name="SQLQuery2.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>SQLQuery2.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Bank_Analysis_details.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:10.154.50.105,1444:False:Jym_Ramaiah</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>10.154.50.105,1444</AssociatedConnSrvName>
+          <AssociatedConnUserName>Jym_Ramaiah</AssociatedConnUserName>
+          <FullPath>Usp_Bank_Analysis_details.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Borrowing_details_Save.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_Borrowing_details_Save.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_CoreDecisionForm_info 59,2019.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_CoreDecisionForm_info 59,2019.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_CoreDecisionForm_info Live.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_CoreDecisionForm_info Live.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_CoreDecisionForm_info.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>Usp_CoreDecisionForm_info.sql</FullPath>
+        </FileNode>
+        <FileNode Name="usp_EEL_income_expenses_save_info.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>usp_EEL_income_expenses_save_info.sql</FullPath>
+        </FileNode>
+        <FileNode Name="usp_EEL_income_expenses_View_info.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>usp_EEL_income_expenses_View_info.sql</FullPath>
+        </FileNode>
+        <FileNode Name="USP_Get_Upload_Bank_Cash_Data.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>USP_Get_Upload_Bank_Cash_Data.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Institution_Details.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_Institution_Details.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Mast_EELPD_Fetch.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:DESKTOP-MKMPTUR:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>DESKTOP-MKMPTUR</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>Usp_Mast_EELPD_Fetch.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Mast_EELPD_Save.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_Mast_EELPD_Save.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Mast_EELPD_Save_API.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_Mast_EELPD_Save_API.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Mast_SanctionMitigates EELDecission.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_Mast_SanctionMitigates EELDecission.sql</FullPath>
+        </FileNode>
+        <FileNode Name="usp_Pd_Details_Save.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>usp_Pd_Details_Save.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Usp_Services_Info.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>Usp_Services_Info.sql</FullPath>
+        </FileNode>
+        <FileNode Name="usp_TVR_info.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:192.168.1.59,2019:False:sqldev</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>192.168.1.59,2019</AssociatedConnSrvName>
+          <AssociatedConnUserName>sqldev</AssociatedConnUserName>
+          <FullPath>usp_TVR_info.sql</FullPath>
+        </FileNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">
+      <Items />
+    </LogicalFolder>
+  </Items>
+</SqlWorkbenchSqlProject>

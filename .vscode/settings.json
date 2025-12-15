@@ -1,0 +1,5 @@
+{
+    "dataworkspace.excludedProjects": [
+        "Migration2025/Migration2025.sqlproj"
+    ]
+}

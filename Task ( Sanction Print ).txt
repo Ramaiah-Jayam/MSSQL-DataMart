@@ -1,0 +1,139 @@
+SELECT Distinct 
+MMI.PotentialID [Lead ID],
+mai.CIF [GLB ID],
+case
+when UG_Region='1' then 'EAST'
+when UG_Region='2' then 'WEST'
+when UG_Region='3' then 'NORTH'
+when UG_Region='4' then 'SOUTH'
+when UG_Region='5' then 'CENTRAL'
+when UG_Region='6' then 'WEST1'
+when UG_Region='7' then 'WEST2'
+when UG_Region='8' then 'SOUTH1'
+when UG_Region='9' then 'SOUTH2'
+else NULL END
+[Region],
+E.mbri_name [Branch],
+MNDE_DSA_Emp_Name+' $ '+ MNDE_Emp_Code AS [SRM Name],
+F.EII_EMPLOYEE_NAME+' $ '+ F.EII_EMP_CODE AS [ASM Name],
+mai.name [Customer Name],
+mli.Loan_vertical_product [Vertical],
+lo.MCI_Name [Product Name],
+l.mlp_name [Scheme Name],
+case
+when TTI.Co_Org_Flag='1' then 'EFL' 
+else 'SIDBI' end
+[SIDBI/EFL],
+convert(decimal(18,2),(isnull(bbB.Insurance_Amt,0)+isnull(Premium_Amt,0)+TTI.Machine_Cost)-    
+(convert(decimal(18,2),isnull(Ca.DownPayment,0))+convert(decimal(18,2),isnull(CCa.LanDownPayment,0))+convert(decimal(18,2),isnull(CCCa.INSDownPayment,0)))) 
+[Finance Amount],
+TTI.Exposure [Net Exposure],
+TTI.ROI [ROI],
+TTI.IRR [IRR],
+TSPD.Timestamp  [Sanction letter generation Date],
+EID.EII_EMPLOYEE_NAME [Username],
+mai.ModifiedDate [Login consideration date],
+TTI.Application_Dt [Sanction date],
+MTCC.[Upfront Cash collateral Amount] [Upfront Cash collateral Amount],
+MTCC.[Upfront Cash collateral type]  [Upfront Cash collateral type],
+MTCC.[Deferred cash collateral Amount] [Deferred cash collateral Amount],
+MTCC.[Deferred cash collateral type] [Deferred cash collateral type],
+TTI.Down_Payment [Down Payment Amount],
+TTI.Tennar [Total Tenure],
+TTI.Tennar - TTI.Adjustble_SD_MM_ADV_No [Net tenure],
+MTCC1.Total_value_of_Machines [TOTAL VLAUE OF MACHINE],
+MTCC2.Total_Market_value [TOTAL VALUE OF LAND]
+--ld.LoanID,
+--TSPD.userid
+
+
+
+--INTO #abc
+
+--select count(*)
+FROM Mast_Account_Info (NOLOCK) mai                                              
+INNER JOIN Mast_Management_Info mmi (NOLOCK) ON mai.TXN_ID = mmi.Customer_Id and mmi.Relationship='BORROWER'                                              
+LEFT JOIN MAST_LEAD_INFO (NOLOCK) mli ON mli.LEAD_ID = mmi.PotentialID   
+LEFT JOIN Txn_TermsandConditions_Info TTI (nolock) ON TTI.Lead_Id=MMI.PotentialID 
+LEFT JOIN Loan_details LD (NOLOCK) ON LD.LoanID=mmi.PotentialID
+LEFT JOIN mast_loanproduct_info(nolock)l on l.mlp_id=TTI.Produt_Id 
+LEFT JOIN Mast_LoanCategory_Info(nolock)lo on lo.MCI_ID=l.MLP_Category 
+LEFT JOIN Mats_Product_Category_Info(nolock)D on D.Txn_Id=lo.Product_Category_id
+LEFT JOIN Mast_Branch_Info(nolock)E on E.MBRI_ID=mli.FUNDING_LOCATION  
+LEFT JOIN Mast_New_DSA_Employee(nolock)H on H.MNDE_Id=TTI.Sales_Emp 
+LEFT JOIN EMPLOYEE_INDUCTION_DETAILS(nolock) F on F.EII_EMP_ID=TTI.Dsa_Emp
+LEFT JOIN (
+SELECT TSPD.*
+FROM Txn_Sanction_Print_Details TSPD
+JOIN (
+    SELECT Lead_id, MAX(Timestamp) AS Max_Timestamp
+    FROM Txn_Sanction_Print_Details
+    GROUP BY Lead_id
+) AS LatestTSPD
+ON TSPD.Lead_id = LatestTSPD.Lead_id
+AND TSPD.Timestamp = LatestTSPD.Max_Timestamp
+)TSPD on TSPD.Lead_id=mmi.PotentialID
+LEFT JOIN Mast_User_Privileges MUP (NOLOCK) ON MUP.Txn_ID=TSPD.UserID
+LEFT JOIN EMPLOYEE_INDUCTION_DETAILS(nolock) EID on EID.EII_EMP_ID=MUP.EII_EMP_ID
+LEFT JOIN   
+ (    
+  SELECT sum(FEE_AMOUNT)+sum(Gst_Amount) Premium_Amt, MLAI_ID LEAD_ID    
+  FROM txn_fee_detailsinloanbooking(NOLOCK) A    
+  JOIN Mast_Financial_Transaction_Types(NOLOCK) B ON A.Fee_ID = B.Txn_Id    
+  WHERE  MFTT_ChargesType <> 2 and EFL_Flag='Y'    
+  GROUP BY MLAI_ID    
+ )BB on BB.LEAD_ID=mmi.PotentialID  
+ left join    
+ (    
+  SELECT sum(FEE_AMOUNT)+sum(Gst_Amount) Insurance_Amt, MLAI_ID LEAD_ID    
+  FROM txn_fee_detailsinloanbooking(NOLOCK) A    
+  JOIN Mast_Financial_Transaction_Types(NOLOCK) B ON A.Fee_ID = B.Txn_Id    
+  WHERE  MFTT_ChargesType = 2 and EFL_Flag='Y'    
+  GROUP BY MLAI_ID    
+ )BBB on BBB.LEAD_ID=mmi.PotentialID    
+ LEFT JOIN     
+ (    
+  select sum(convert(money,VPM_Present_Value))LOAN_AMOUNT,LEAD_ID,(sum(isnull(VPM_EFLorVendor,0)))DownPayment --+sum(isnull(VPM_DownPaymentAmount,0))    
+  from TXN_VEHICLE_PLANT_MACHINARY_INFO(NOLOCK)     
+  where  VPM_Security_Flag_Id=1    
+  group by LEAD_ID    
+ )CA  ON cA.LEAD_ID = mmi.PotentialID
+ LEFT JOIN     
+ (    
+  select sum(convert(money,LOAN_AMOUNT))lanLOAN_AMOUNT,LEAD_ID,(sum(isnull(SO_EFLorVendor,0)))LanDownPayment     
+  from TXN_SECURITY_OFFERED_INFO(NOLOCK)     
+  where  SO_Security_Flag_Id=1    
+  group by LEAD_ID    
+ )CCA  ON cCA.LEAD_ID =mmi.PotentialID  
+ LEFT JOIN     
+ (    
+  select sum(convert(money,INS_EFLorVendor))Sum_Assured,LEAD_ID,(sum(isnull(INS_EFLorVendor,0)))INSDownPayment     
+  from mast_CollInsurance_Details(NOLOCK)       
+  group by LEAD_ID    
+ )CCCA  ON cCCA.LEAD_ID =mmi.PotentialID
+ LEFT JOIN 
+ (
+ SELECT PotentialID PotentialID,
+    SUM(CASE WHEN type = 'IN' THEN Cashcolletral ELSE 0 END) AS [Deferred cash collateral Amount],
+    SUM(CASE WHEN type = 'DB' THEN Cashcolletral ELSE 0 END) AS [Upfront Cash collateral Amount],
+	case when Refund ='N' then 'Adjustable' else 'Refundable' end [Upfront Cash collateral type],
+	case when Refund ='N' then 'Adjustable' else 'Refundable' end [Deferred cash collateral type]
+FROM Mast_TermsandConditions_Cashcolletral
+group by PotentialID,Refund
+) MTCC ON MTCC.PotentialID=MMI.PotentialID
+LEFT JOIN (
+select TXN.LEAD_ID LEAD_ID,SUM(TRY_CAST(MVP.Total_value_of_Machines AS BIGINT)) AS Total_value_of_Machines
+from MASTER_VEHICLE_PLANT_MACHINARY_INFO MVP
+join TXN_VEHICLE_PLANT_MACHINARY_INFO  TXN on MVP.VPM_CODE=TXN.VPM_CODE
+GROUP BY TXN.LEAD_ID
+) MTCC1 on MTCC1.LEAD_ID=mmi.PotentialID
+LEFT JOIN (
+select TSI.LEAD_ID LEAD_ID,SUM(CAST(MSI.Total_Market_value AS BIGINT)) Total_Market_value
+from MASTER_SECURITY_OFFERED_INFO MSI
+join TXN_SECURITY_OFFERED_INFO  TSI on MSI.SO_CODE=TSI.SO_CODE
+GROUP BY TSI.LEAD_ID
+)MTCC2 on MTCC2.LEAD_ID=mmi.PotentialID
+ where D.Product_Category='CORE' and ld.loanid is null and TSPD.Lead_id is not null and TSPD.UserID <>1  
+)
+AND CAST(TSPD.Timestamp AS DATE) between '2025-01-01' and  '2025-09-03'
+ order by TSPD.Timestamp  asc
